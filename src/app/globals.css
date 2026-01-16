@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+/* ORBIT AUDIO Design System */
+:root {
+  /* Core Palette */
+  --deep-void: #0F1115;
+  --acid-lime: #D4F769;
+  --gunmetal: #1E2129;
+  --off-white: #F2F2F2;
+  --slate: #708090;
+  
+  /* Semantic Mapping */
+  --background: var(--deep-void);
+  --foreground: var(--off-white);
+  --accent: var(--acid-lime);
+  --surface: var(--gunmetal);
+  --muted: var(--slate);
+}
+
+@theme inline {
+  --color-deep-void: var(--deep-void);
+  --color-acid-lime: var(--acid-lime);
+  --color-gunmetal: var(--gunmetal);
+  --color-off-white: var(--off-white);
+  --color-slate: var(--slate);
+  --font-heading: var(--font-syne);
+  --font-body: var(--font-space-grotesk);
+}
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), system-ui, sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Hide Scrollbar Utility */
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Typography Utilities */
+.heading {
+  font-family: var(--font-heading), system-ui, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.body-text {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* Button Styles */
+.btn-primary {
+  background: var(--acid-lime);
+  color: #000000;
+  border: none;
+  padding: 16px 32px;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 0 30px rgba(212, 247, 105, 0.4);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--off-white);
+  border: 1px solid var(--off-white);
+  padding: 16px 32px;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: var(--off-white);
+  color: var(--deep-void);
+}
+
+/* Glow Effects */
+.glow-lime {
+  box-shadow: 0 0 20px rgba(212, 247, 105, 0.2);
+}
+
+.text-glow {
+  text-shadow: 0 0 40px rgba(212, 247, 105, 0.3);
+}
